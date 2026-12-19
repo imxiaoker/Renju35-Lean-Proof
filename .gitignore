@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.tex
+*.pdf
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.aux
+*.toc
+*.synctex.gz
+*.xdv
+/paper/figures/
+/paper/boards.py
+/paper/speccode.py
